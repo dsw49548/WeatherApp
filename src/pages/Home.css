@@ -11,10 +11,69 @@
     align-items: flex-start;
 }
 
+.search-wrapper {
+    flex: 1;
+    position: relative;
+}
+
+.candidates-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 4px;
+    z-index: 10;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.candidate-item {
+    width: 100%;
+    padding: 12px 16px;
+    text-align: left;
+    background: none;
+    border: none;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+}
+
+.candidate-item:hover {
+    background: #f5f5f5;
+}
+
+.candidate-item:last-child {
+    border-bottom: none;
+}
+
+.candidate-loading {
+    color: #666;
+    font-style: italic;
+    cursor: default;
+}
+
+.candidate-loading:hover {
+    background: white;
+}
+
 .cities-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 20px;
+}
+
+.no-results {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.no-results p {
+    font-size: 18px;
+    color: #666;
+    margin: 0;
 }
 
 @media (max-width: 768px) {

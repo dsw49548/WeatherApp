@@ -1,10 +1,13 @@
-/* global process */
-import {combineSlices, configureStore} from '@reduxjs/toolkit';
+import {combineReducers, configureStore} from '@reduxjs/toolkit';
 import {setupListeners} from '@reduxjs/toolkit/query';
 import logger from 'redux-logger';
-import {weatherSlice} from './slices/weatherSlice';
+import weatherReducer from './slices/weatherSlice';
+import preferencesReducer from './slices/preferencesSlice';
 
-const rootReducer = combineSlices(weatherSlice);
+const rootReducer = combineReducers({
+    weather: weatherReducer,
+    preferences: preferencesReducer,
+});
 
 const store = configureStore({
     reducer: rootReducer,

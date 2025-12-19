@@ -6,9 +6,21 @@
 
 .favorites h2 {
     color: #333;
-    margin-bottom: 16px;
+    margin-bottom: 24px;
 }
 
 .favorites p {
     color: #666;
+}
+
+.favorites-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .favorites-grid {
+        grid-template-columns: 1fr;
+    }
 }

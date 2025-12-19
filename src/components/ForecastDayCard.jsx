@@ -4,7 +4,7 @@ import './ForecastDayCard.css';
 
 export function ForecastDayCard({day, unit}) {
     const date = new Date(day.dateISO);
-    const dayName = date.toLocaleDateString('pl-PL', {weekday: 'short'});
+    const dayName = date.toLocaleDateString('en-US', {weekday: 'short'});
     const dayNumber = date.getDate();
 
     const getWindDirection = (deg) => {
@@ -31,7 +31,7 @@ export function ForecastDayCard({day, unit}) {
             <div className="forecast-condition">{day.condition}</div>
             <div className="forecast-details">
                 <div className="forecast-detail-item">
-                    <span className="detail-label">Opady:</span>
+                    <span className="detail-label">Precipitation:</span>
                     <span className="detail-value">
                         {day.precipitation.popPct}%{' '}
                         {day.precipitation.type !== 'none'
@@ -40,13 +40,13 @@ export function ForecastDayCard({day, unit}) {
                     </span>
                 </div>
                 <div className="forecast-detail-item">
-                    <span className="detail-label">Wiatr:</span>
+                    <span className="detail-label">Wind:</span>
                     <span className="detail-value">
                         {day.windSpeedAvg.toFixed(1)} m/s
                     </span>
                 </div>
                 <div className="forecast-detail-item">
-                    <span className="detail-label">Zachmurzenie:</span>
+                    <span className="detail-label">Cloudiness:</span>
                     <span className="detail-value">
                         {day.cloudinessAvgPct}%
                     </span>

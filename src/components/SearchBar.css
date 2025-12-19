@@ -4,17 +4,47 @@
     margin-bottom: 20px;
 }
 
-.search-input {
+.search-input-wrapper {
+    position: relative;
     flex: 1;
+}
+
+.search-input {
+    width: 100%;
     padding: 10px 16px;
+    padding-right: 40px;
     border: 1px solid #ddd;
     border-radius: 4px;
     font-size: 16px;
+    box-sizing: border-box;
 }
 
 .search-input:focus {
     outline: none;
     border-color: #097969;
+}
+
+.search-clear {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 24px;
+    line-height: 1;
+    color: #999;
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-clear:hover {
+    color: #333;
 }
 
 .search-button {

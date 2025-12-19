@@ -1,23 +1,28 @@
+import {useSelector, useDispatch} from 'react-redux';
+import {setUnit} from '../slices/preferencesSlice';
 import './UnitSwitcher.css';
 
-export function UnitSwitcher({unit, onChange}) {
+export function UnitSwitcher() {
+    const unit = useSelector((state) => state.preferences.unit);
+    const dispatch = useDispatch();
+
     return (
         <div className="unit-switcher">
             <button
                 className={`unit-button ${unit === 'C' ? 'active' : ''}`}
-                onClick={() => onChange('C')}
+                onClick={() => dispatch(setUnit('C'))}
             >
                 °C
             </button>
             <button
                 className={`unit-button ${unit === 'F' ? 'active' : ''}`}
-                onClick={() => onChange('F')}
+                onClick={() => dispatch(setUnit('F'))}
             >
                 °F
             </button>
             <button
                 className={`unit-button ${unit === 'K' ? 'active' : ''}`}
-                onClick={() => onChange('K')}
+                onClick={() => dispatch(setUnit('K'))}
             >
                 K
             </button>

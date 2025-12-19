@@ -4,8 +4,34 @@
     padding: 20px;
 }
 
+.loading-state,
+.error-state {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.loading-state p,
+.error-state p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.retry-button {
+    background: #097969;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.retry-button:hover {
+    background: #088F8F;
+}
+
 .back-button {
-    display: inline-block;
     background: #097969;
     color: white;
     border: none;
@@ -14,7 +40,6 @@
     cursor: pointer;
     font-size: 16px;
     margin-bottom: 20px;
-    text-decoration: none;
     transition: background 0.2s;
 }
 
@@ -27,6 +52,12 @@
     justify-content: space-between;
     align-items: center;
     margin-bottom: 24px;
+}
+
+.details-header-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
 }
 
 .details-city-name {

@@ -1,45 +1,50 @@
-# Programowanie Front-end (szbalon projektu)
+# Weather App
 
-W tym repozytorium znajdziecie szablon projektu, który można wykorzystać przy tworzeniu projektu semestralnego. Zawiera on skonfigurowane podstawowe biblioteki, które mogą być przydatne podczas pracy oraz proponowaną skturkturę katalogów.
+A React-based weather application displaying current weather conditions and 5-day forecasts for cities.
 
-## Jak uruchomić projekt
+## Requirements
 
-W pierwszej kolejności należy użyć narzędzia NVM do wybrania odpowiedniej wersji Node.js:
-```shell
-nvm use
-```
+- Node.js (v20.18.0 or later recommended)
+- npm
 
-Jeżeli narzędzie zwróci błąd o tym, że obecnie nie jest zainstalowana żądana wersja Node'a, wówczas należy użyć komendy:
-```shell
-nvm install 20.18.0
-nvm use
-```
+## Installation
 
-Następnie należy zainstalować biblioteki wymagane do uruchomienia projektu:
+Install project dependencies:
+
 ```shell
 npm install
 ```
 
-Potem projekt można uruchomić w przeglądarce używając polecenia:
+## Running the Project
+
+Start the development server:
+
 ```shell
-npm start
+npm run dev
 ```
 
-## Lista zainstalowanych bibliotek
+The application will open automatically in your browser at `http://localhost:3000`.
 
-* React,
-* React Redux + ReduxJS Toolkit,
-* React Router Dom,
-* Axios,
-* ESLint + Prettier
+## Building for Production
 
-## Struktura katalogów
+Create a production build:
 
-* `components` - katalog zawierający pomniejsze komponenty, które mogą zostać wykorzystane do budowy podstron aplikacji,
-* `constants` - zawiera definicje wszystkich stałych, typów wyliczeniowych,
-* `functions` - katalog z funkcjami pomocniczymi,
-* `hooks` - zawiera definicje dedykowanych dla aplikacji hook'ów
-* `services` - katalog zawierający funkcje i klasy odpowiedzialne za np. komunikację z REST API,
-* `slices` - katalog zawierający definicje reducerów (biblioteka Redux).
+```shell
+npm run build
+```
 
+## OpenWeather API Key
+
+This application requires an API key from OpenWeatherMap to fetch real weather data.
+
+1. Create a free account at [OpenWeatherMap](https://openweathermap.org/api)
+2. Navigate to your API keys section in the dashboard
+3. Copy your API key
+4. Create a `.env.local` file in the root directory of the project
+5. Add the following content:
+
+```
+VITE_OWM_API_KEY=your_api_key_here
+VITE_OWM_BASE_URL=https://api.openweathermap.org
+```
 
