@@ -1,0 +1,53 @@
+.city-card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.city-card {
+    background: #f5f5f5;
+    border-radius: 8px;
+    padding: 16px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid #ddd;
+}
+
+.city-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.city-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.city-name {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.city-card-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.city-card-info {
+    flex: 1;
+}
+
+.city-temp {
+    font-size: 24px;
+    font-weight: bold;
+    color: #097969;
+    margin-bottom: 4px;
+}
+
+.city-condition {
+    font-size: 14px;
+    color: #666;
+}

@@ -1,0 +1,70 @@
+.forecast-day-card {
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+    min-width: 150px;
+}
+
+.forecast-day-header {
+    margin-bottom: 8px;
+}
+
+.forecast-day-name {
+    font-size: 12px;
+    color: #666;
+    text-transform: capitalize;
+}
+
+.forecast-day-number {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 2px;
+}
+
+.forecast-temps {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin: 8px 0;
+}
+
+.forecast-temp-max {
+    font-size: 16px;
+    font-weight: bold;
+    color: #097969;
+}
+
+.forecast-temp-min {
+    font-size: 14px;
+    color: #999;
+}
+
+.forecast-condition {
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.forecast-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 10px;
+}
+
+.forecast-detail-item {
+    display: flex;
+    justify-content: space-between;
+}
+
+.detail-label {
+    color: #666;
+}
+
+.detail-value {
+    color: #333;
+    font-weight: 500;
+}

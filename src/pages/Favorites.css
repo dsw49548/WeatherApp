@@ -1,0 +1,14 @@
+.favorites {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.favorites h2 {
+    color: #333;
+    margin-bottom: 16px;
+}
+
+.favorites p {
+    color: #666;
+}

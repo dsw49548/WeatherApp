@@ -16,4 +16,32 @@ dist
 dist-ssr
 *.local
 
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+.cache/
+.vite/
+.temp/
+.tmp/
+
+coverage/
+.nyc_output/
+*.lcov
+
+*.swp
+*.swo
+*~
+.~*
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
